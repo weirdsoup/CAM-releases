@@ -15,7 +15,7 @@ Custom Audio Manager(CAM)의 Windows 배포판을 받는 저장소입니다. CAM
 Release 본문에 세 파일의 SHA-256이 있습니다. 받은 파일이 손상되지 않았는지 PowerShell에서 확인할 수 있습니다.
 
 ```powershell
-Get-FileHash .\CustomAudioManager-0.11.3.zip -Algorithm SHA256
+Get-FileHash .\CustomAudioManager-0.12.2.zip -Algorithm SHA256
 ```
 
 파일 이름의 버전은 받은 Release에 맞게 바꿉니다.
@@ -23,8 +23,11 @@ Get-FileHash .\CustomAudioManager-0.11.3.zip -Algorithm SHA256
 ## 설치와 업데이트
 
 - **처음 사용** ZIP을 쓰기 가능한 폴더에 모두 풀고 `CustomAudioManager.exe`를 실행합니다.
-- **업데이트** ZIP을 기존 CAM 폴더 밖의 다른 폴더에 풀고 `Install.cmd`를 실행합니다. 기존 설정·프로필과 가져온 TAG DLL은 그대로 남습니다.
-- **되돌리기** 업데이트한 뒤 기존 설치 폴더에서 `Rollback.cmd`를 실행하면 직전 백업을 복원합니다.
+- **앱에서 업데이트 (0.12.2부터)** 앱 설정의 `업데이트`에서 `업데이트 확인`을 누르거나 새 버전 알림·트레이 메뉴에서 설치를 고릅니다. CAM이 이 저장소의 최신 Release에서 ZIP을 받아 SHA-256을 확인한 뒤 CAM을 닫고 설치해 다시 시작합니다. 이미 받은 ZIP은 압축을 풀지 않고 `ZIP 파일로 업데이트`에서 골라 설치합니다. `새 버전 자동 확인`에서 확인 주기를 고를 수 있으며, 설치는 직접 누를 때만 합니다.
+- **ZIP으로 업데이트** ZIP을 기존 CAM 폴더 밖의 다른 폴더에 풀고 `Install.cmd`를 실행합니다. 0.12.0 이하에서 올릴 때는 이 방법을 씁니다.
+- **되돌리기** 0.12.2부터는 앱 설정 `업데이트`의 `이전 버전으로 되돌리기`에서 백업 날짜를 골라 되돌립니다. 앱을 쓸 수 없으면 기존 설치 폴더에서 `Rollback.cmd`를 실행해 직전 백업을 복원합니다.
+
+어느 방법으로 업데이트해도 기존 설정·프로필과 가져온 TAG DLL은 그대로 남습니다.
 
 설치 위치 조건, 화면별 기능, 진단 방법은 ZIP 안의 `README.ko.md`에 있습니다. 버전별 변경 사항은 Release 본문과 ZIP 안의 `RELEASE-NOTES.ko.md`에 있습니다.
 
